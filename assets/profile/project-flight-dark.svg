@@ -10,7 +10,7 @@
   <text x="54" y="64" fill="#8B8D93" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">ROUTE_MONITOR / PYTHON</text>
 
   <line x1="64" y1="228" x2="576" y2="228" stroke="#F38020" stroke-width="1.2" stroke-dasharray="5 5"/>
-  <text x="64" y="216" text-anchor="start" fill="#F38020" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.8">TARGET THRESHOLD</text>
+  <text x="320" y="246" text-anchor="middle" fill="#F38020" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.8">TARGET THRESHOLD</text>
 
   <path d="M 116 254 C 210 92, 410 92, 524 214" stroke="#F5F4F0" stroke-width="1.8" fill="none"/>
   <path d="M 116 254 C 220 144, 400 144, 524 214" stroke="#454A56" stroke-width="1" stroke-dasharray="3 4" fill="none"/>

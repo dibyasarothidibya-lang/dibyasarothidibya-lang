@@ -12,7 +12,7 @@
 
   <!-- Horizontal price threshold dashed line -->
   <line x1="64" y1="228" x2="576" y2="228" stroke="#F38020" stroke-width="1.2" stroke-dasharray="5 5"/>
-  <text x="64" y="216" text-anchor="start" fill="#F38020" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.8">TARGET THRESHOLD</text>
+  <text x="320" y="246" text-anchor="middle" fill="#F38020" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.8">TARGET THRESHOLD</text>
 
   <!-- Clean geometric route arc -->
   <path d="M 116 254 C 210 92, 410 92, 524 214" stroke="#111110" stroke-width="1.8" fill="none"/>
