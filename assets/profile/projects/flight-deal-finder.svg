@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none">
+  <!-- Warm sand-cream editorial background -->
+  <rect width="1200" height="800" fill="#FBE8D9"/>
+
+  <!-- Subtle outer frame rule -->
+  <rect x="44" y="44" width="1112" height="712" stroke="#D9B195" stroke-width="1.5" fill="none"/>
+
+  <!-- Minimalist monoline globe -->
+  <g transform="translate(600, 400)">
+    <circle r="236" stroke="#C1693B" stroke-width="4.5" fill="#FDF2E9"/>
+
+    <!-- Minimalist stylized continent linework -->
+    <g stroke="#C1693B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- Europe / Africa continuous contour -->
+      <path d="M -88 -110 C -62 -136, -12 -152, 46 -144 C 102 -136, 160 -114, 186 -72 C 202 -46, 198 -10, 178 14 C 154 44, 128 38, 106 58 C 88 74, 80 104, 62 118"/>
+      <path d="M -112 -52 C -144 -28, -162 24, -148 76 C -138 112, -110 158, -82 178 C -56 196, -34 176, -24 148 C -10 108, -2 72, 16 42 C 28 22, 16 -4, -6 -12 C -26 -20, -34 -36, -56 -42"/>
+      <!-- Subtle Mediterranean / Red Sea line -->
+      <path d="M -62 -46 C -42 -66, -10 -70, 12 -58 C 28 -48, 36 -30, 56 -22"/>
+      <!-- South Asia / Southeast Asia sweep -->
+      <path d="M 48 -8 C 60 12, 68 38, 84 44 C 98 50, 114 26, 130 22 C 148 18, 160 40, 172 58"/>
+      <!-- Subtle Australia hint -->
+      <path d="M 142 128 C 166 112, 198 116, 208 142 C 216 164, 190 184, 162 176"/>
+    </g>
+
+    <!-- Latitude / longitude faint arcs -->
+    <ellipse cx="0" cy="0" rx="236" ry="72" stroke="#C1693B" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- Sweeping dashed orbital flight path -->
+  <path d="M 222 486 C 172 280, 502 222, 816 346 C 1010 422, 1020 584, 836 608" stroke="#C1693B" stroke-width="4" stroke-dasharray="14 14" stroke-linecap="round" fill="none"/>
+
+  <!-- Geometric airplane silhouette positioned cleanly on the arc -->
+  <g transform="translate(658, 314) rotate(-32) scale(1.28)" fill="#C1693B">
+    <path d="M 0 -10 L 24 -10 L 42 -42 L 54 -42 L 42 -10 L 62 -10 L 72 -24 L 82 -24 L 76 0 L 82 24 L 72 24 L 62 10 L 42 10 L 54 42 L 42 42 L 24 10 L 0 10 C -14 10, -14 -10, 0 -10 Z"/>
+  </g>
+
+  <!-- Minimalist price-alert ticket stub motif (bottom right) -->
+  <g transform="translate(918, 594)">
+    <rect width="184" height="92" fill="#FFFFFF" stroke="#C1693B" stroke-width="2.5"/>
+    <line x1="56" y1="0" x2="56" y2="92" stroke="#C1693B" stroke-width="1.8" stroke-dasharray="5 5"/>
+    <circle cx="28" cy="46" r="10" fill="#C1693B"/>
+    <line x1="78" y1="34" x2="158" y2="34" stroke="#C1693B" stroke-width="4"/>
+    <line x1="78" y1="54" x2="134" y2="54" stroke="#D9B195" stroke-width="4"/>
+  </g>
+</svg>

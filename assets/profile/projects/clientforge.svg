@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none">
+  <defs>
+    <pattern id="cfGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E312D" stroke-width="0.8" stroke-opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm architectural canvas -->
+  <rect width="1200" height="800" fill="#F6F5F0"/>
+  <!-- Deep forest-charcoal left spine -->
+  <rect x="0" y="0" width="32" height="800" fill="#162925"/>
+  <!-- Subtle technical blueprint grid -->
+  <rect x="64" y="56" width="1072" height="688" fill="url(#cfGrid)"/>
+
+  <!-- Multi-tenant layered workspace planes (asymmetric) -->
+  <!-- Back tenant plane -->
+  <rect x="280" y="106" width="760" height="460" fill="#E3EAE7" stroke="#162925" stroke-width="2"/>
+  <!-- Middle tenant plane -->
+  <rect x="200" y="164" width="760" height="460" fill="#FFFFFF" stroke="#162925" stroke-width="2.5"/>
+  <rect x="200" y="164" width="760" height="22" fill="#162925"/>
+
+  <!-- Left forged anvil / interlocking modular pillars -->
+  <g transform="translate(106, 268)">
+    <rect x="0" y="0" width="196" height="104" fill="#162925"/>
+    <rect x="0" y="104" width="112" height="260" fill="#2A6F62"/>
+    <rect x="112" y="104" width="84" height="128" fill="#F38020"/>
+    <rect x="112" y="232" width="84" height="132" fill="#FFFFFF" stroke="#162925" stroke-width="2.5"/>
+    <!-- Precision interlocking notch -->
+    <circle cx="154" cy="298" r="22" fill="#162925"/>
+    <circle cx="154" cy="298" r="8" fill="#F6F5F0"/>
+  </g>
+
+  <!-- Inside middle workspace: clean modular contract & ledger blocks -->
+  <g transform="translate(348, 224)">
+    <!-- Row 1: Proposal / Scope blocks -->
+    <rect x="0" y="0" width="268" height="118" fill="#F6F5F0" stroke="#162925" stroke-width="1.8"/>
+    <rect x="22" y="26" width="144" height="14" fill="#162925"/>
+    <rect x="22" y="54" width="212" height="8" fill="#B6C6C1"/>
+    <rect x="22" y="72" width="176" height="8" fill="#B6C6C1"/>
+    <rect x="22" y="90" width="66" height="10" fill="#F38020"/>
+
+    <rect x="292" y="0" width="268" height="118" fill="#2A6F62"/>
+    <circle cx="426" cy="59" r="32" fill="none" stroke="#F6F5F0" stroke-width="3"/>
+    <line x1="426" y1="59" x2="426" y2="38" stroke="#F6F5F0" stroke-width="3"/>
+    <line x1="426" y1="59" x2="444" y2="69" stroke="#F38020" stroke-width="3"/>
+
+    <!-- Row 2: Milestones timeline bar -->
+    <rect x="0" y="146" width="560" height="72" fill="#FFFFFF" stroke="#162925" stroke-width="1.8"/>
+    <line x1="42" y1="182" x2="518" y2="182" stroke="#162925" stroke-width="2"/>
+    <rect x="42" y="170" width="24" height="24" fill="#162925"/>
+    <rect x="196" y="170" width="24" height="24" fill="#2A6F62"/>
+    <rect x="350" y="170" width="24" height="24" fill="#F38020"/>
+    <circle cx="518" cy="182" r="12" fill="#F6F5F0" stroke="#162925" stroke-width="2.5"/>
+
+    <!-- Row 3: Invoice / Payment settlement bars -->
+    <rect x="0" y="246" width="382" height="102" fill="#FFFFFF" stroke="#162925" stroke-width="1.8"/>
+    <rect x="22" y="274" width="120" height="46" fill="#E3EAE7"/>
+    <rect x="158" y="274" width="200" height="10" fill="#162925"/>
+    <rect x="158" y="294" width="160" height="8" fill="#B6C6C1"/>
+    <rect x="158" y="312" width="112" height="8" fill="#B6C6C1"/>
+
+    <rect x="406" y="246" width="154" height="102" fill="#162925"/>
+    <path d="M 454 297 L 474 317 L 514 277" stroke="#F38020" stroke-width="7" stroke-linecap="square" fill="none"/>
+  </g>
+
+  <!-- Bottom right registration mark -->
+  <g stroke="#162925" stroke-width="2">
+    <line x1="1040" y1="704" x2="1120" y2="704"/>
+    <line x1="1120" y1="644" x2="1120" y2="704"/>
+  </g>
+</svg>

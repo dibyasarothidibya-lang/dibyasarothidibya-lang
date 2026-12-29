@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none">
+  <defs>
+    <pattern id="dhDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2D5F7E" fill-opacity="0.16"/>
+    </pattern>
+    <pattern id="dhHatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#18222B" stroke-width="1.2" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Warm editorial canvas -->
+  <rect width="1200" height="800" fill="#F8F7F2"/>
+  <!-- Deep slate top/right structural framing edge -->
+  <rect x="0" y="0" width="1200" height="26" fill="#18222B"/>
+  <rect x="1174" y="0" width="26" height="800" fill="#18222B"/>
+
+  <!-- Subtle left dot field -->
+  <rect x="64" y="96" width="380" height="608" fill="url(#dhDots)"/>
+
+  <!-- Left zone: Unstructured incoming source sheets (offset, tilted subtly) -->
+  <g transform="translate(120, 185) rotate(-8)">
+    <rect width="196" height="248" fill="#FFFFFF" stroke="#18222B" stroke-width="2.5"/>
+    <rect x="22" y="28" width="110" height="12" fill="#18222B"/>
+    <rect x="22" y="54" width="152" height="6" fill="#B9C4CC"/>
+    <rect x="22" y="72" width="134" height="6" fill="#B9C4CC"/>
+    <rect x="22" y="90" width="144" height="6" fill="#B9C4CC"/>
+    <rect x="22" y="122" width="152" height="58" fill="url(#dhHatch)" stroke="#2D5F7E" stroke-width="1.5"/>
+    <rect x="22" y="196" width="88" height="8" fill="#F38020"/>
+  </g>
+
+  <g transform="translate(178, 286) rotate(4)">
+    <rect width="196" height="248" fill="#FFFFFF" stroke="#18222B" stroke-width="2.5"/>
+    <rect x="22" y="28" width="64" height="64" fill="#2D5F7E"/>
+    <rect x="98" y="34" width="76" height="8" fill="#18222B"/>
+    <rect x="98" y="54" width="58" height="6" fill="#B9C4CC"/>
+    <rect x="98" y="72" width="68" height="6" fill="#B9C4CC"/>
+    <line x1="22" y1="118" x2="174" y2="118" stroke="#18222B" stroke-width="1.8"/>
+    <rect x="22" y="138" width="152" height="7" fill="#B9C4CC"/>
+    <rect x="22" y="158" width="118" height="7" fill="#B9C4CC"/>
+    <rect x="22" y="178" width="138" height="7" fill="#B9C4CC"/>
+    <rect x="22" y="206" width="62" height="14" fill="#18222B"/>
+  </g>
+
+  <!-- Center Extraction Gate / Sorting Columns -->
+  <g>
+    <rect x="476" y="126" width="28" height="548" fill="#18222B"/>
+    <rect x="524" y="126" width="14" height="548" fill="#2D5F7E"/>
+    <rect x="556" y="126" width="8" height="548" fill="#F38020"/>
+
+    <!-- Horizontal flow connectors cutting cleanly through the gate -->
+    <g stroke="#18222B" stroke-width="2.5">
+      <line x1="398" y1="258" x2="646" y2="258"/>
+      <line x1="398" y1="398" x2="646" y2="398"/>
+      <line x1="398" y1="538" x2="646" y2="538"/>
+    </g>
+    <circle cx="560" cy="258" r="10" fill="#F8F7F2" stroke="#18222B" stroke-width="2.5"/>
+    <circle cx="560" cy="398" r="10" fill="#F38020" stroke="#18222B" stroke-width="2.5"/>
+    <circle cx="560" cy="538" r="10" fill="#F8F7F2" stroke="#18222B" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right zone: Structured normalized dataset container matrix -->
+  <g transform="translate(646, 152)">
+    <rect width="452" height="496" fill="#FFFFFF" stroke="#18222B" stroke-width="2.5"/>
+    <!-- Container top accent bar -->
+    <rect x="0" y="0" width="452" height="32" fill="#2D5F7E"/>
+    <rect x="388" y="0" width="64" height="32" fill="#F38020"/>
+
+    <!-- Rigid grid dividers -->
+    <g stroke="#18222B" stroke-width="1.8">
+      <line x1="0" y1="110" x2="452" y2="110"/>
+      <line x1="0" y1="188" x2="452" y2="188"/>
+      <line x1="0" y1="266" x2="452" y2="266"/>
+      <line x1="0" y1="344" x2="452" y2="344"/>
+      <line x1="0" y1="422" x2="452" y2="422"/>
+      <line x1="128" y1="32" x2="128" y2="496"/>
+      <line x1="312" y1="32" x2="312" y2="496"/>
+    </g>
+
+    <!-- Crisp structured data bars -->
+    <rect x="24" y="60" width="76" height="22" fill="#18222B"/>
+    <rect x="152" y="64" width="128" height="14" fill="#2D5F7E"/>
+    <rect x="336" y="64" width="84" height="14" fill="#D5DEE4"/>
+
+    <rect x="24" y="138" width="58" height="22" fill="#18222B"/>
+    <rect x="152" y="142" width="110" height="14" fill="#B9C4CC"/>
+    <rect x="336" y="138" width="22" height="22" fill="#F38020"/>
+    <rect x="368" y="142" width="54" height="14" fill="#18222B"/>
+
+    <rect x="24" y="216" width="82" height="22" fill="#2D5F7E"/>
+    <rect x="152" y="220" width="134" height="14" fill="#18222B"/>
+    <rect x="336" y="220" width="66" height="14" fill="#D5DEE4"/>
+
+    <rect x="24" y="294" width="66" height="22" fill="#18222B"/>
+    <rect x="152" y="298" width="96" height="14" fill="#2D5F7E"/>
+    <rect x="336" y="298" width="90" height="14" fill="#18222B"/>
+
+    <rect x="24" y="372" width="78" height="22" fill="#18222B"/>
+    <rect x="152" y="376" width="124" height="14" fill="#D5DEE4"/>
+    <rect x="336" y="372" width="46" height="22" fill="#2D5F7E"/>
+
+    <rect x="24" y="450" width="52" height="22" fill="#F38020"/>
+    <rect x="152" y="454" width="114" height="14" fill="#18222B"/>
+    <rect x="336" y="454" width="82" height="14" fill="#B9C4CC"/>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none">
+  <!-- Warm editorial white surface -->
+  <rect width="1200" height="800" fill="#FAF9F6"/>
+
+  <!-- Subtle architectural 12-column guide lines -->
+  <g stroke="#E4E1DA" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="800"/>
+    <line x1="200" y1="0" x2="200" y2="800"/>
+    <line x1="300" y1="0" x2="300" y2="800"/>
+    <line x1="400" y1="0" x2="400" y2="800"/>
+    <line x1="500" y1="0" x2="500" y2="800"/>
+    <line x1="600" y1="0" x2="600" y2="800"/>
+    <line x1="700" y1="0" x2="700" y2="800"/>
+    <line x1="800" y1="0" x2="800" y2="800"/>
+    <line x1="900" y1="0" x2="900" y2="800"/>
+    <line x1="1000" y1="0" x2="1000" y2="800"/>
+    <line x1="1100" y1="0" x2="1100" y2="800"/>
+  </g>
+  <g stroke="#E4E1DA" stroke-width="1">
+    <line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="500" x2="1200" y2="500"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="700" x2="1200" y2="700"/>
+  </g>
+
+  <!-- Asymmetric bold geometric monogram 'D' -->
+  <g transform="translate(200, 100)">
+    <rect x="0" y="0" width="120" height="600" fill="#141413"/>
+    <path d="M 120 0 H 220 C 385.685 0 520 134.315 520 300 C 520 465.685 385.685 600 220 600 H 120 V 480 H 220 C 319.411 480 400 399.411 400 300 C 400 200.589 319.411 120 220 120 H 120 V 0 Z" fill="#141413"/>
+    <!-- Inner orange modular counter accent -->
+    <rect x="160" y="180" width="120" height="240" fill="#F38020"/>
+  </g>
+
+  <!-- Right modular layout blocks (editorial grid system) -->
+  <g transform="translate(800, 100)">
+    <rect x="0" y="0" width="300" height="100" fill="#FFFFFF" stroke="#141413" stroke-width="2.5"/>
+    <rect x="24" y="34" width="144" height="12" fill="#141413"/>
+    <rect x="24" y="56" width="96" height="8" fill="#B8B5AC"/>
+    <rect x="252" y="34" width="24" height="24" fill="#F38020"/>
+
+    <rect x="0" y="140" width="140" height="260" fill="#141413"/>
+    <rect x="160" y="140" width="140" height="120" fill="#FFFFFF" stroke="#141413" stroke-width="2.5"/>
+    <circle cx="230" cy="200" r="32" fill="#F38020"/>
+    <rect x="160" y="280" width="140" height="120" fill="#2A5E7A"/>
+
+    <rect x="0" y="440" width="300" height="160" fill="#FFFFFF" stroke="#141413" stroke-width="2.5"/>
+    <line x1="28" y1="490" x2="272" y2="490" stroke="#141413" stroke-width="5"/>
+    <line x1="28" y1="520" x2="220" y2="520" stroke="#C6C3BA" stroke-width="4"/>
+    <line x1="28" y1="546" x2="248" y2="546" stroke="#C6C3BA" stroke-width="4"/>
+  </g>
+
+  <!-- Registration corner marks -->
+  <g stroke="#141413" stroke-width="2">
+    <line x1="60" y1="100" x2="84" y2="100"/>
+    <line x1="100" y1="60" x2="100" y2="84"/>
+    <line x1="1116" y1="700" x2="1140" y2="700"/>
+    <line x1="1100" y1="716" x2="1100" y2="740"/>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none">
+  <!-- Warm editorial cream canvas -->
+  <rect width="1200" height="800" fill="#F9F4EC"/>
+  <!-- Right vertical structural bar -->
+  <rect x="1164" y="0" width="36" height="800" fill="#1C1917"/>
+  <!-- Subtle horizontal guide rules -->
+  <g stroke="#E3D9C8" stroke-width="1">
+    <line x1="0" y1="200" x2="1164" y2="200"/>
+    <line x1="0" y1="400" x2="1164" y2="400"/>
+    <line x1="0" y1="600" x2="1164" y2="600"/>
+  </g>
+
+  <!-- Incoming channel conduits converging into central hub -->
+  <g stroke="#1C1917" stroke-width="3" fill="none">
+    <path d="M 284 200 H 404 C 452 200, 452 400, 500 400"/>
+    <path d="M 284 400 H 500"/>
+    <path d="M 284 600 H 404 C 452 600, 452 400, 500 400"/>
+  </g>
+
+  <!-- Outgoing fulfillment routes -->
+  <g stroke="#1C1917" stroke-width="3" fill="none">
+    <path d="M 700 400 C 760 400, 760 272, 824 272 H 920"/>
+    <path d="M 700 400 C 760 400, 760 528, 824 528 H 920"/>
+  </g>
+  <!-- Highlighted primary dispatch line -->
+  <line x1="700" y1="400" x2="920" y2="400" stroke="#D96B27" stroke-width="4.5"/>
+
+  <!-- Left: Three distinct channel source tiles -->
+  <!-- Channel 1: Social inbox bubble -->
+  <g transform="translate(108, 134)">
+    <rect width="176" height="132" fill="#FFFFFF" stroke="#1C1917" stroke-width="2.5"/>
+    <rect x="44" y="34" width="88" height="52" fill="#D96B27"/>
+    <polygon points="64,86 64,104 84,86" fill="#D96B27"/>
+    <line x1="60" y1="53" x2="116" y2="53" stroke="#FFFFFF" stroke-width="4"/>
+    <line x1="60" y1="68" x2="98" y2="68" stroke="#FFFFFF" stroke-width="4"/>
+  </g>
+
+  <!-- Channel 2: Storefront / marketplace -->
+  <g transform="translate(108, 334)">
+    <rect width="176" height="132" fill="#1C1917"/>
+    <rect x="42" y="42" width="92" height="58" fill="#F9F4EC"/>
+    <rect x="34" y="32" width="108" height="20" fill="#D96B27"/>
+    <rect x="74" y="68" width="28" height="32" fill="#1C1917"/>
+  </g>
+
+  <!-- Channel 3: Order ticket -->
+  <g transform="translate(108, 534)">
+    <rect width="176" height="132" fill="#FFFFFF" stroke="#1C1917" stroke-width="2.5"/>
+    <rect x="40" y="34" width="96" height="64" fill="#E8E3D9" stroke="#1C1917" stroke-width="2"/>
+    <line x1="56" y1="54" x2="120" y2="54" stroke="#1C1917" stroke-width="3"/>
+    <line x1="56" y1="68" x2="104" y2="68" stroke="#6F8B78" stroke-width="3"/>
+    <line x1="56" y1="82" x2="112" y2="82" stroke="#1C1917" stroke-width="3"/>
+  </g>
+
+  <!-- Center: Precision OmniOS Central Hub -->
+  <g transform="translate(600, 400)">
+    <circle r="118" fill="#F9F4EC" stroke="#1C1917" stroke-width="2" stroke-dasharray="6 8"/>
+    <circle r="96" fill="#1C1917"/>
+    <circle r="64" fill="none" stroke="#D96B27" stroke-width="10"/>
+    <circle r="30" fill="#F9F4EC"/>
+    <circle r="11" fill="#D96B27"/>
+  </g>
+
+  <!-- Right: Dispatched fulfillment parcels -->
+  <g transform="translate(920, 218)">
+    <rect width="152" height="108" fill="#FFFFFF" stroke="#1C1917" stroke-width="2.5"/>
+    <rect x="0" y="0" width="152" height="18" fill="#6F8B78"/>
+    <line x1="76" y1="18" x2="76" y2="108" stroke="#1C1917" stroke-width="1.5"/>
+    <rect x="24" y="48" width="28" height="28" fill="#1C1917"/>
+  </g>
+
+  <g transform="translate(920, 346)">
+    <rect width="152" height="108" fill="#D96B27" stroke="#1C1917" stroke-width="2.5"/>
+    <line x1="0" y1="54" x2="152" y2="54" stroke="#1C1917" stroke-width="2"/>
+    <rect x="52" y="34" width="48" height="40" fill="#F9F4EC" stroke="#1C1917" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(920, 474)">
+    <rect width="152" height="108" fill="#FFFFFF" stroke="#1C1917" stroke-width="2.5"/>
+    <rect x="0" y="0" width="152" height="18" fill="#1C1917"/>
+    <circle cx="76" cy="64" r="20" fill="none" stroke="#6F8B78" stroke-width="4"/>
+    <path d="M 67 64 L 74 71 L 86 57" stroke="#1C1917" stroke-width="3" fill="none"/>
+  </g>
+</svg>

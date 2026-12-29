@@ -11,13 +11,49 @@ I prefer straightforward architecture, clean data models, and software that beha
 
 ---
 
-### Featured Projects
+### Private Systems
+
+<table>
+  <tr>
+    <td colspan="2">
+      <img src="./assets/profile/projects/data-harbour.svg" alt="Data Harbour editorial illustration" width="100%" />
+      <br /><br />
+      <strong>Data Harbour</strong> &nbsp;·&nbsp; <code>Private</code> &nbsp;·&nbsp; <code>Python</code> <code>Playwright</code> <code>BeautifulSoup</code> <code>Docker</code>
+      <br />
+      End-to-end web extraction, document intelligence, and streaming data processing platform turning websites, APIs, and multi-format documents into structured, validated datasets with multi-tenant workspace isolation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/profile/projects/clientforge.svg" alt="ClientForge editorial illustration" width="100%" />
+      <br /><br />
+      <strong>ClientForge</strong> &nbsp;·&nbsp; <code>Private</code>
+      <br />
+      Multi-tenant SaaS platform for agencies and freelancers managing clients, projects, proposals, invoices, and Stripe payments.
+      <br />
+      <code>Next.js</code> <code>Django</code> <code>PostgreSQL</code> <code>Stripe</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/profile/projects/omnios.svg" alt="OmniOS editorial illustration" width="100%" />
+      <br /><br />
+      <strong>OmniOS</strong> &nbsp;·&nbsp; <code>Private</code>
+      <br />
+      Omnichannel commerce operating system unifying social inboxes, marketplace orders, and courier fulfillment for D2C brands and retailers.
+      <br />
+      <code>TypeScript</code> <code>Next.js</code> <code>Express.js</code>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### Public Projects
 
 <table>
   <tr>
     <td colspan="2">
       <a href="https://mediguard.us.ci/">
-        <img src="./assets/profile/project-mediguard.png" alt="MediGuard AI live interface" width="100%" />
+        <img src="./assets/profile/projects/mediguard.svg" alt="MediGuard AI editorial illustration" width="100%" />
       </a>
       <br /><br />
       <strong>MediGuard AI</strong> &nbsp;·&nbsp; <code>Django REST</code> <code>PostgreSQL</code> <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code>
@@ -29,25 +65,8 @@ I prefer straightforward architecture, clean data models, and software that beha
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://dibyasarothi.is-a.dev/">
-        <img src="./assets/profile/project-portfolio.png" alt="Personal website screenshot" width="100%" />
-      </a>
-      <br /><br />
-      <strong>dibyasarothi.is-a.dev</strong>
-      <br />
-      Personal engineering site and project archive.
-      <br />
-      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code>
-      <br />
-      <a href="https://dibyasarothi.is-a.dev/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/dibyasarothidibya-lang/dibyasarothi-portfolio">Repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/dibyasarothidibya-lang/Flight-Deal-Finder">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-flight-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/profile/project-flight-light.svg" />
-          <img src="./assets/profile/project-flight-light.svg" alt="Flight Deal Finder illustration" width="100%" />
-        </picture>
+        <img src="./assets/profile/projects/flight-deal-finder.svg" alt="Flight Deal Finder editorial illustration" width="100%" />
       </a>
       <br /><br />
       <strong>Flight Deal Finder</strong>
@@ -58,15 +77,9 @@ I prefer straightforward architecture, clean data models, and software that beha
       <br />
       <a href="https://github.com/dibyasarothidibya-lang/Flight-Deal-Finder">Repository ↗</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/dibyasarothidibya-lang/Quizzler-Desktop-Quiz-App">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-quizzler-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/profile/project-quizzler-light.svg" />
-          <img src="./assets/profile/project-quizzler-light.svg" alt="Quizzler desktop app illustration" width="100%" />
-        </picture>
+        <img src="./assets/profile/projects/quizzler.svg" alt="Quizzler editorial illustration" width="100%" />
       </a>
       <br /><br />
       <strong>Quizzler</strong>
@@ -77,13 +90,11 @@ I prefer straightforward architecture, clean data models, and software that beha
       <br />
       <a href="https://github.com/dibyasarothidibya-lang/Quizzler-Desktop-Quiz-App">Repository ↗</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/dibyasarothidibya-lang/Clean-Blog-Flask-Bootstrap">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/project-blog-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/profile/project-blog-light.svg" />
-          <img src="./assets/profile/project-blog-light.svg" alt="Clean Blog illustration" width="100%" />
-        </picture>
+        <img src="./assets/profile/projects/clean-blog.svg" alt="Clean Blog editorial illustration" width="100%" />
       </a>
       <br /><br />
       <strong>Clean Blog</strong>
@@ -93,6 +104,19 @@ I prefer straightforward architecture, clean data models, and software that beha
       <code>Python</code> <code>Flask</code> <code>Jinja2</code>
       <br />
       <a href="https://github.com/dibyasarothidibya-lang/Clean-Blog-Flask-Bootstrap">Repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dibyasarothi.is-a.dev/">
+        <img src="./assets/profile/projects/personal-site.svg" alt="Personal Site editorial illustration" width="100%" />
+      </a>
+      <br /><br />
+      <strong>dibyasarothi.is-a.dev</strong>
+      <br />
+      Personal engineering site and project archive.
+      <br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code>
+      <br />
+      <a href="https://dibyasarothi.is-a.dev/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/dibyasarothidibya-lang/dibyasarothi-portfolio">Repository ↗</a>
     </td>
   </tr>
 </table>
