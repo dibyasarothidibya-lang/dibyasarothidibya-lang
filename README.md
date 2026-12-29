@@ -15,12 +15,23 @@ I prefer straightforward architecture, clean data models, and software that beha
 
 <table>
   <tr>
-    <td colspan="2">
+    <td width="50%" valign="top">
       <img src="./assets/profile/projects/data-harbour.svg" alt="Data Harbour editorial illustration" width="100%" />
       <br /><br />
-      <strong>Data Harbour</strong> &nbsp;·&nbsp; <code>Private</code> &nbsp;·&nbsp; <code>Python</code> <code>Playwright</code> <code>BeautifulSoup</code> <code>Docker</code>
+      <strong>Data Harbour</strong> &nbsp;·&nbsp; <code>Private</code>
       <br />
-      End-to-end web extraction, document intelligence, and streaming data processing platform turning websites, APIs, and multi-format documents into structured, validated datasets with multi-tenant workspace isolation.
+      Web extraction, document intelligence, and streaming data processing platform turning websites, APIs, and documents into structured datasets.
+      <br />
+      <code>Python</code> <code>Playwright</code> <code>BeautifulSoup</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/profile/projects/voiceops.svg" alt="VoiceOPS editorial illustration" width="100%" />
+      <br /><br />
+      <strong>VoiceOPS</strong> &nbsp;·&nbsp; <code>Private</code>
+      <br />
+      Multi-tenant AI voice operations and workflow automation platform with pluggable Twilio, Vapi, and Retell adapters and a visual flow engine.
+      <br />
+      <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Next.js</code>
     </td>
   </tr>
   <tr>
